@@ -10,7 +10,7 @@ namespace Tyuiu.ShaykhelislamovaDA.Sprint3.Task4.V13.Lib
             {
                 if(x == 0)
                 {
-                    continue;
+                    break;
                 }
                 p *= (Math.Tan(x));
             }
